@@ -1,0 +1,17 @@
+@model ErrorViewModel
+@{
+    ViewData["Title"] = "Error";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card border-0 shadow-sm p-4">
+            <h1 class="h3 mb-3">Something went wrong</h1>
+            <p class="mb-0">The app hit an unexpected error. Please try again.</p>
+            @if (Model.ShowRequestId)
+            {
+                <p class="text-muted mt-3 mb-0"><strong>Request ID:</strong> @Model.RequestId</p>
+            }
+        </div>
+    </div>
+</div>

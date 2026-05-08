@@ -1,0 +1,102 @@
+:root {
+  --bg-start: #0b1020;
+  --bg-end: #172554;
+  --surface: rgba(12, 18, 38, 0.78);
+  --surface-border: rgba(255, 255, 255, 0.12);
+  --text-main: #eef2ff;
+  --text-muted: rgba(238, 242, 255, 0.75);
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at top left, rgba(96, 165, 250, 0.28), transparent 30%),
+    radial-gradient(circle at right, rgba(14, 165, 233, 0.24), transparent 25%),
+    linear-gradient(160deg, var(--bg-start), var(--bg-end));
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.page-shell {
+  min-height: 100vh;
+}
+
+.nav-surface {
+  background: rgba(8, 15, 32, 0.85);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.9fr);
+  gap: 1.5rem;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  backdrop-filter: blur(20px);
+}
+
+.hero-copy h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  margin-bottom: 0.75rem;
+}
+
+.lead {
+  color: var(--text-muted);
+  max-width: 42rem;
+}
+
+.hero-panel {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.panel-item {
+  padding: 1rem 1.1rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.panel-item span {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+}
+
+.panel-item strong {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 1.05rem;
+}
+
+.btn-light {
+  color: #0b1020;
+}
+
+@media (max-width: 768px) {
+  .hero-card {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+}
